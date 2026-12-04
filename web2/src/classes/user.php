@@ -70,14 +70,14 @@ class user
 				// $mail->SMTPAuth   = TRUE;
 				// $mail->SMTPSecure = "tls";
 				// $mail->Port       = 587;
-				// $mail->Host       = "admin@gmail.com";
-				// $mail->Username   = "viettrungcntt03@gmail.com";
-				// $mail->Password   = "googleviettrungcntt03";
+				// $mail->Host       = "smtp.example.com";
+				// $mail->Username   = "your-email@example.com";
+				// $mail->Password   = "your-app-secret";
 
 				// $mail->IsHTML(true);
 				// $mail->CharSet = 'UTF-8';
 				// $mail->AddAddress($email, "recipient-name");
-				// $mail->SetFrom("viettrungcntt03@gmail.com", "HKT-shop");
+				// $mail->SetFrom("your-email@example.com", "HKT-shop");
 				// $mail->Subject = "Xác nhận email tài khoản - HKT-shop";
 				// $mail->Body = "<h3>Cảm ơn bạn đã đăng ký tài khoản tại website HKT-shop </h3></br>Đây là mã xác minh tài khoản của bạn: " . $captcha . "";
 
