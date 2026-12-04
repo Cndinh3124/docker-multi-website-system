@@ -3,8 +3,8 @@
     <div id="top-header">
         <div class="container">
             <ul class="header-links pull-left">
-                <li><a href="#"><i class="fa fa-phone"></i> +0938-900-000</a></li>
-                <li><a href="#"><i class="fa fa-envelope-o"></i> hongphat701@gmail.com</a></li>
+                <li><a href="#"><i class="fa fa-phone"></i> +84-000-000-000</a></li>
+                <li><a href="#"><i class="fa fa-envelope-o"></i> contact@example.com</a></li>
                 <li><a href="#"><i class="fa fa-map-marker"></i> 180 Cao Lỗ</a></li>
             </ul>
             <ul class="header-links pull-right">
